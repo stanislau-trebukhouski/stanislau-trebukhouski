@@ -1,6 +1,6 @@
 # Hi, I'm Stanislau
 
-I'm a senior software engineer in Białystok, Poland, with 6+ years in production React and TypeScript. I'm looking for a remote senior frontend or product engineering role. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/strebukhouski/).
+I'm a senior software engineer in Białystok, Poland, with 6+ years in production React and TypeScript. I'm open to remote senior frontend and product engineering roles. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/strebukhouski/).
 
 ## At work
 
