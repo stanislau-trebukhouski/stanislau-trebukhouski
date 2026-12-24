@@ -29,4 +29,8 @@ That code is private, so here are small projects that show how I approach simila
 </tr>
 </table>
 
+### Prompt Pyramid
+
+[Three Claude Code skills](https://github.com/stanislau-trebukhouski/prompt-pyramid) for working with coding agents. You describe a task in your own words, compare what you asked for with what you will get, and approve once. Agents then build it and have to show proof for every promised result. A small script checks that nothing got lost on the way.
+
 I also make [Presenter Timer](https://github.com/stanislau-trebukhouski/presenter-timer-releases), a desktop meeting timer that stays out of the screen you share.
